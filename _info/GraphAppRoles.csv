@@ -71,6 +71,8 @@
 "83262d98-99cb-496d-8da9-e0ceed85d0ed","AzureEventGridSecureWebhookSubscriber","AzureEventGridSecureWebhookSubscriber","Azure Event Grid Role"
 "16cfd41b-476f-45bf-8e79-023b95ecc920","oneread","OneRead","OneRead API Access"
 "46314cfe-5021-44c3-a00c-e5e4fdc9b5ac","Connector.Register","Register connectors","Allows a service or application to register Global Secure Access Private Network Connectors."
+"88eaef90-36a1-472a-9c74-79292d335744","A365Registry.ReadWrite.All","Read and write all A365 registry data","Allows the app to read and write all A365 registry data."
+"60d2fe22-8a5e-4583-a679-4baa944dbaa2","A365Registry.Read.All","Read all A365 registry data","Allows the app to read all A365 registry data."
 "9dc589c5-a8c4-48f9-b5ed-45e837c109c1","allareas.admin","All Areas Admin","Admin of all areas"
 "c4850657-e464-465e-a229-11c7fed2cf7e","dataflow.s2s","Dataflow Application","An S2S dataflow application"
 "98ed40ef-611a-4479-bd35-eaa7863e946a","PeopleSettings.ReadWrite.All","Read and write all tenant-wide people settings","Allows the application to read and write tenant-wide people settings without a signed-in user."

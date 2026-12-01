@@ -876,6 +876,30 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allows the app to read and write all A365 registry data on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read and write all A365 registry data",
+    "Id": "85eebcd8-4e2b-42de-bd39-5d7ba492b5ba",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read and write all A365 registry data on behalf of the signed-in user.",
+    "UserConsentDisplayName": "Read and write all A365 registry data",
+    "Value": "A365Registry.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows the app to read all A365 registry data on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read all A365 registry data",
+    "Id": "8b6b59f5-f7c6-408a-8df5-a31de442e915",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read all A365 registry data on behalf of the signed-in user.",
+    "UserConsentDisplayName": "Read all A365 registry data",
+    "Value": "A365Registry.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Allows the user access to AgentX APIs.",
     "AdminConsentDisplayName": "Allows the user access to the AgentX APIs",
     "Id": "698232ed-e9f5-492e-8e0e-5c34378767a7",

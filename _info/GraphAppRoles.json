@@ -865,6 +865,30 @@
   },
   {
     "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read and write all A365 registry data.",
+    "DisplayName": "Read and write all A365 registry data",
+    "Id": "88eaef90-36a1-472a-9c74-79292d335744",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "A365Registry.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read all A365 registry data.",
+    "DisplayName": "Read all A365 registry data",
+    "Id": "60d2fe22-8a5e-4583-a679-4baa944dbaa2",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "A365Registry.Read.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
       "User"
     ],
     "Description": "Admin of all areas",

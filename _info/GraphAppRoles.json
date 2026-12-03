@@ -15027,24 +15027,24 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to update the results for the AppValidation request submitted in Teams Developer Portal. ",
-    "DisplayName": "AppValidationResult.ReadWrite.All",
-    "Id": "6a040c26-0d11-4c89-96a6-b18e396e33be",
-    "IsEnabled": true,
-    "Origin": "Application",
-    "Value": "AppValidationResult.ReadWrite.All",
-    "AdditionalProperties": {}
-  },
-  {
-    "AllowedMemberTypes": [
-      "Application"
-    ],
     "Description": "Allows the app to validate pending app-ingestion requests for Teams Platform.",
     "DisplayName": "AppIngestionRequest.Validate.All",
     "Id": "125eb975-f89a-4807-b696-11f7e7eb1294",
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "AppIngestionRequest.Validate.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to update the results for the AppValidation request submitted in Teams Developer Portal. ",
+    "DisplayName": "AppValidationResult.ReadWrite.All",
+    "Id": "6a040c26-0d11-4c89-96a6-b18e396e33be",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "AppValidationResult.ReadWrite.All",
     "AdditionalProperties": {}
   },
   {

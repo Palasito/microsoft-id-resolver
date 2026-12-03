@@ -22944,15 +22944,15 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows the app to validate pending app-ingestion requests for Teams Platform.",
-    "AdminConsentDisplayName": "AppIngestionRequest.Validate.All",
-    "Id": "125eb975-f89a-4807-b696-11f7e7eb1294",
+    "AdminConsentDescription": "This allows user to read and write app definitions",
+    "AdminConsentDisplayName": "AppDefinitions.ReadWrite",
+    "Id": "3fc1908d-6997-4c38-baac-87fd7e50e781",
     "IsEnabled": true,
     "Origin": null,
-    "Type": "Admin",
-    "UserConsentDescription": "Allows the app to validate pending app-ingestion requests for Teams Platform, on behalf of the signed-in user.",
-    "UserConsentDisplayName": "AppIngestionRequest.Validate.All",
-    "Value": "AppIngestionRequest.Validate.All",
+    "Type": "User",
+    "UserConsentDescription": "This allows user to read and write app definitions",
+    "UserConsentDisplayName": "Read and write app definitions",
+    "Value": "AppDefinitions.ReadWrite",
     "AdditionalProperties": {}
   },
   {
@@ -22968,15 +22968,15 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "This allows user to read and write app definitions",
-    "AdminConsentDisplayName": "AppDefinitions.ReadWrite",
-    "Id": "3fc1908d-6997-4c38-baac-87fd7e50e781",
+    "AdminConsentDescription": "Allows the app to validate pending app-ingestion requests for Teams Platform.",
+    "AdminConsentDisplayName": "AppIngestionRequest.Validate.All",
+    "Id": "125eb975-f89a-4807-b696-11f7e7eb1294",
     "IsEnabled": true,
     "Origin": null,
-    "Type": "User",
-    "UserConsentDescription": "This allows user to read and write app definitions",
-    "UserConsentDisplayName": "Read and write app definitions",
-    "Value": "AppDefinitions.ReadWrite",
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to validate pending app-ingestion requests for Teams Platform, on behalf of the signed-in user.",
+    "UserConsentDisplayName": "AppIngestionRequest.Validate.All",
+    "Value": "AppIngestionRequest.Validate.All",
     "AdditionalProperties": {}
   },
   {

@@ -1304,6 +1304,7 @@
 "f031a3e7-c1cf-4a4e-b3b2-b230123ebef2","AppIngestion.Write","Perform write operations on ingested apps","Allows the app to publish a new app, update or withdraw an existing app on behalf of the signed-in user."
 "723ae776-88e2-41ae-a328-162e2ef59f42","AgentBlueprint.ReadWrite","Allow the app to read and write Agent Blueprints on behalf of the signed in user.","Allow the app to read and write Agent Blueprints on behalf of the signed in user."
 "8b6db0f8-fa3d-4f4c-843a-52052616f3f7","AgentInstance.Read","Read Agent ID instances on behalf of the signed-in user.","Allows the app to read Agent ID instances on behalf of the signed-in user."
+"d953e2f7-b4db-444d-845c-44beeb9900a9","User.ReadWrite","Read and modify meeting content","Allows the app to read and modify meeting content on behalf of the signed-in user."
 "ada1b44b-4474-40ed-b32c-e3543dccec0e","OneLake.ReadWrite.All","Make API calls that read and write OneLake metadata","Allows the app to make API calls that read and write OneLake metadata, on your behalf."
 "547211ef-7223-404f-8519-fee52fda6402","OneLake.Read.All","Make API calls that read OneLake metadata","Allows the app to make API calls that read OneLake metadata on your behalf."
 "5809ab1d-9154-49e7-a105-d82760eac8cf","Workspace.GitUpdate.All","Make API calls that update workspace content and setting from remote git repository.","Allows the app to make API calls that update workspace content and setting from remote git repository, on behalf of the signed-in user."

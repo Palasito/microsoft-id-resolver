@@ -15660,6 +15660,18 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allows the app to read and modify meeting content on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "Read and modify meeting content",
+    "Id": "d953e2f7-b4db-444d-845c-44beeb9900a9",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to read and modify meeting content on your behalf.",
+    "UserConsentDisplayName": "Read and modify meeting content",
+    "Value": "User.ReadWrite",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Allows the app to make API calls that read and write OneLake metadata, on your behalf.",
     "AdminConsentDisplayName": "Make API calls that read and write OneLake metadata",
     "Id": "ada1b44b-4474-40ed-b32c-e3543dccec0e",

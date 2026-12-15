@@ -22599,7 +22599,7 @@
     "AdminConsentDescription": "Allows the calling app to invoke Commerce Pricing APIs as the signed-in user.",
     "AdminConsentDisplayName": "Access Commerce Pricing APIs on behalf of the signed-in user",
     "Id": "a7558686-77a5-4d0c-8563-d803e81c784c",
-    "IsEnabled": true,
+    "IsEnabled": false,
     "Origin": null,
     "Type": "User",
     "UserConsentDescription": "Allows the app to call Commerce Pricing APIs on your behalf.",

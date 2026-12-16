@@ -11938,24 +11938,24 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows Agents to read and write USX Agent exposed data.",
-    "DisplayName": "Read and write all USX Agent exposed data",
-    "Id": "9cbb4289-4c67-42b1-8235-6d4b5eaea452",
-    "IsEnabled": true,
-    "Origin": "Application",
-    "Value": "USX.ReadWrite.All",
-    "AdditionalProperties": {}
-  },
-  {
-    "AllowedMemberTypes": [
-      "Application"
-    ],
     "Description": "Allows the app to read XDR and Sentinel data and update Guided Response tasks.",
     "DisplayName": "GAIA.ReadWrite",
     "Id": "fd87d3ee-3d17-48f9-aaef-ebb83d353d86",
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "GAIA.ReadWrite",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows Agents to read and write USX Agent exposed data.",
+    "DisplayName": "Read and write all USX Agent exposed data",
+    "Id": "9cbb4289-4c67-42b1-8235-6d4b5eaea452",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "USX.ReadWrite.All",
     "AdditionalProperties": {}
   },
   {

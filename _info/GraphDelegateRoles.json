@@ -2316,18 +2316,6 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "This allows app to read pool usage report on behalf of the signed-in user.",
-    "AdminConsentDisplayName": "PoolUsage-Internal.Read",
-    "Id": "148d3390-ac09-4e45-8bd9-13bf7773eebe",
-    "IsEnabled": true,
-    "Origin": null,
-    "Type": "User",
-    "UserConsentDescription": "This allows app to read pool usage report on behalf of the signed-in user.",
-    "UserConsentDisplayName": "PoolUsage-Internal.Read",
-    "Value": "PoolUsage-Internal.Read",
-    "AdditionalProperties": {}
-  },
-  {
     "AdminConsentDescription": "This allows app to read license data on behalf of the signed-in user.",
     "AdminConsentDisplayName": "License-Internal.Read",
     "Id": "851eaece-1eae-4715-9b2b-3be09f265017",
@@ -2337,6 +2325,18 @@
     "UserConsentDescription": "This allows app to read license data on behalf of the signed-in user.",
     "UserConsentDisplayName": "License-Internal.Read",
     "Value": "License-Internal.Read",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "This allows app to read pool usage report on behalf of the signed-in user.",
+    "AdminConsentDisplayName": "PoolUsage-Internal.Read",
+    "Id": "148d3390-ac09-4e45-8bd9-13bf7773eebe",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "User",
+    "UserConsentDescription": "This allows app to read pool usage report on behalf of the signed-in user.",
+    "UserConsentDisplayName": "PoolUsage-Internal.Read",
+    "Value": "PoolUsage-Internal.Read",
     "AdditionalProperties": {}
   },
   {

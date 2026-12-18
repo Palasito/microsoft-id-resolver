@@ -19176,6 +19176,30 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allow the application to view the titles of OneNote notebooks and sections; view all pages; modify all pages and create new pages on behalf of the signed-in user. It cannot access password protected sections.",
+    "AdminConsentDisplayName": "View and modify OneNote notebooks",
+    "Id": "7edff6c9-f308-4b8b-9a6d-847e041e880a",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "User",
+    "UserConsentDescription": "Allow the application to view the titles of OneNote notebooks and sections; view all pages; modify all pages and create new pages on your behalf. It cannot access password protected sections.",
+    "UserConsentDisplayName": "View and modify OneNote notebooks",
+    "Value": "Notes.ReadWrite",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allow the application to view and modify the contents of all OneNote notebooks and sections that the signed-in user has access to. It cannot access password protected sections.",
+    "AdminConsentDisplayName": "View and modify OneNote notebooks in your organization",
+    "Id": "f554dcfe-c273-4d79-9354-4f18f8464b3e",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "User",
+    "UserConsentDescription": "Allow the application to view and modify the contents of all OneNote notebooks and sections that you have access to. It cannot access password protected sections.",
+    "UserConsentDisplayName": "View and modify OneNote notebooks in your organization",
+    "Value": "Notes.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Allow the application to view the titles of OneNote notebooks and sections and create new pages on behalf of the signed-in user.",
     "AdminConsentDisplayName": "Create pages in OneNote notebooks",
     "Id": "ab111d9c-370c-4905-a23f-788795f510dc",
@@ -19221,30 +19245,6 @@
     "UserConsentDescription": "Allow the application to view the contents of all OneNote notebooks and sections that you have access to. It cannot view password protected sections.",
     "UserConsentDisplayName": "View OneNote notebooks in your organization",
     "Value": "Notes.Read.All",
-    "AdditionalProperties": {}
-  },
-  {
-    "AdminConsentDescription": "Allow the application to view and modify the contents of all OneNote notebooks and sections that the signed-in user has access to. It cannot access password protected sections.",
-    "AdminConsentDisplayName": "View and modify OneNote notebooks in your organization",
-    "Id": "f554dcfe-c273-4d79-9354-4f18f8464b3e",
-    "IsEnabled": true,
-    "Origin": null,
-    "Type": "User",
-    "UserConsentDescription": "Allow the application to view and modify the contents of all OneNote notebooks and sections that you have access to. It cannot access password protected sections.",
-    "UserConsentDisplayName": "View and modify OneNote notebooks in your organization",
-    "Value": "Notes.ReadWrite.All",
-    "AdditionalProperties": {}
-  },
-  {
-    "AdminConsentDescription": "Allow the application to view the titles of OneNote notebooks and sections; view all pages; modify all pages and create new pages on behalf of the signed-in user. It cannot access password protected sections.",
-    "AdminConsentDisplayName": "View and modify OneNote notebooks",
-    "Id": "7edff6c9-f308-4b8b-9a6d-847e041e880a",
-    "IsEnabled": true,
-    "Origin": null,
-    "Type": "User",
-    "UserConsentDescription": "Allow the application to view the titles of OneNote notebooks and sections; view all pages; modify all pages and create new pages on your behalf. It cannot access password protected sections.",
-    "UserConsentDisplayName": "View and modify OneNote notebooks",
-    "Value": "Notes.ReadWrite",
     "AdditionalProperties": {}
   },
   {

@@ -1251,24 +1251,12 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the user to create channels",
-    "DisplayName": "channels.readwrite",
-    "Id": "162b1576-a2b2-458d-b7b9-04481911b4ef",
+    "Description": "Allows the user to create and manage Teams and Channels",
+    "DisplayName": "teams-internal.readwrite",
+    "Id": "5063317c-fd8e-4efd-94b8-60a68284f8c4",
     "IsEnabled": true,
     "Origin": "Application",
-    "Value": "channels.readwrite",
-    "AdditionalProperties": {}
-  },
-  {
-    "AllowedMemberTypes": [
-      "Application"
-    ],
-    "Description": "Allows the user to create team templates",
-    "DisplayName": "teamtemplates.readwrite",
-    "Id": "fb90b455-d8cb-43db-85c7-4985d8072ed3",
-    "IsEnabled": true,
-    "Origin": "Application",
-    "Value": "teamtemplates.readwrite",
+    "Value": "teams-internal.readwrite",
     "AdditionalProperties": {}
   },
   {
@@ -1287,12 +1275,24 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the user to create and manage Teams and Channels",
-    "DisplayName": "teams-internal.readwrite",
-    "Id": "5063317c-fd8e-4efd-94b8-60a68284f8c4",
+    "Description": "Allows the user to create team templates",
+    "DisplayName": "teamtemplates.readwrite",
+    "Id": "fb90b455-d8cb-43db-85c7-4985d8072ed3",
     "IsEnabled": true,
     "Origin": "Application",
-    "Value": "teams-internal.readwrite",
+    "Value": "teamtemplates.readwrite",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the user to create channels",
+    "DisplayName": "channels.readwrite",
+    "Id": "162b1576-a2b2-458d-b7b9-04481911b4ef",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "channels.readwrite",
     "AdditionalProperties": {}
   },
   {
@@ -12994,24 +12994,24 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "Allows the app to read, update, delete and perform actions on Enterprise Insights data, without a signed-in user.",
-    "DisplayName": "Manage all Enterprise Insight data",
-    "Id": "e36263dd-a5a9-488a-9fb6-8efc97320e2b",
-    "IsEnabled": true,
-    "Origin": "Application",
-    "Value": "EnterpriseInsights.ReadWrite.All",
-    "AdditionalProperties": {}
-  },
-  {
-    "AllowedMemberTypes": [
-      "Application"
-    ],
     "Description": "Allows the app to read, update, delete and perform actions on Inventory data, without a signed-in user.",
     "DisplayName": "Manage all Inventory data",
     "Id": "b2734fa3-8dfe-40a9-bdab-1e1901202739",
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "Inventory.ReadWrite.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "Allows the app to read, update, delete and perform actions on Enterprise Insights data, without a signed-in user.",
+    "DisplayName": "Manage all Enterprise Insight data",
+    "Id": "e36263dd-a5a9-488a-9fb6-8efc97320e2b",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "EnterpriseInsights.ReadWrite.All",
     "AdditionalProperties": {}
   },
   {
@@ -16551,24 +16551,24 @@
     "AllowedMemberTypes": [
       "Application"
     ],
-    "Description": "This will allow clients to call MEC's OCE API",
-    "DisplayName": "MEC OCE API Access Role",
-    "Id": "2dd1a339-84bc-4c89-8097-df493bf1205c",
-    "IsEnabled": true,
-    "Origin": "Application",
-    "Value": "OCE.API.Access",
-    "AdditionalProperties": {}
-  },
-  {
-    "AllowedMemberTypes": [
-      "Application"
-    ],
     "Description": "This will allow clients to call MEC API",
     "DisplayName": "MEC API Access Role",
     "Id": "732149af-bb52-4df0-b209-9e28189b2528",
     "IsEnabled": true,
     "Origin": "Application",
     "Value": "MEC.API.Access",
+    "AdditionalProperties": {}
+  },
+  {
+    "AllowedMemberTypes": [
+      "Application"
+    ],
+    "Description": "This will allow clients to call MEC's OCE API",
+    "DisplayName": "MEC OCE API Access Role",
+    "Id": "2dd1a339-84bc-4c89-8097-df493bf1205c",
+    "IsEnabled": true,
+    "Origin": "Application",
+    "Value": "OCE.API.Access",
     "AdditionalProperties": {}
   },
   {

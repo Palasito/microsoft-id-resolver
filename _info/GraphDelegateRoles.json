@@ -21348,30 +21348,6 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allows a pre-authorized application to evaluate neptune.",
-    "AdminConsentDisplayName": "Licensing.Jarvis.ReadWrite",
-    "Id": "57172c45-e997-40bb-9501-828eb03fe29c",
-    "IsEnabled": true,
-    "Origin": null,
-    "Type": "Admin",
-    "UserConsentDescription": "Allows the app to evaluate neptune.",
-    "UserConsentDisplayName": "Licensing.Jarvis.ReadWrite",
-    "Value": "Licensing.Jarvis.ReadWrite",
-    "AdditionalProperties": {}
-  },
-  {
-    "AdminConsentDescription": "Allows reading billing policies",
-    "AdminConsentDisplayName": "Read Billing Policies",
-    "Id": "a8f422ae-8922-45d4-a8f1-275a6bd43077",
-    "IsEnabled": true,
-    "Origin": null,
-    "Type": "User",
-    "UserConsentDescription": "Allows reading billing policies",
-    "UserConsentDisplayName": "Read Billing Policies",
-    "Value": "Licensing.BillingPolicies.Read",
-    "AdditionalProperties": {}
-  },
-  {
     "AdminConsentDescription": "Allows a pre-authorized application to read and update Licensing spend policies for Power Platform account provisioning.",
     "AdminConsentDisplayName": "Licensing.SpendPolicy.ReadWrite",
     "Id": "bc7585ca-3178-4f02-8f18-fe21cb28616a",
@@ -21405,6 +21381,30 @@
     "UserConsentDescription": "Allows the app to read write and update billing policies.",
     "UserConsentDisplayName": "Licensing.BillingPolicies.ReadWrite",
     "Value": "Licensing.BillingPolicies.ReadWrite",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows a pre-authorized application to evaluate neptune.",
+    "AdminConsentDisplayName": "Licensing.Jarvis.ReadWrite",
+    "Id": "57172c45-e997-40bb-9501-828eb03fe29c",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the app to evaluate neptune.",
+    "UserConsentDisplayName": "Licensing.Jarvis.ReadWrite",
+    "Value": "Licensing.Jarvis.ReadWrite",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allows reading billing policies",
+    "AdminConsentDisplayName": "Read Billing Policies",
+    "Id": "a8f422ae-8922-45d4-a8f1-275a6bd43077",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "User",
+    "UserConsentDescription": "Allows reading billing policies",
+    "UserConsentDisplayName": "Read Billing Policies",
+    "Value": "Licensing.BillingPolicies.Read",
     "AdditionalProperties": {}
   },
   {

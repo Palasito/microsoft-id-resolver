@@ -21408,15 +21408,15 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Grants access to execute all operations of Dataverse connector",
-    "AdminConsentDisplayName": "Execute all operations of Dataverse connector",
-    "Id": "9247bf48-93e9-48a1-821c-2a5dec0a0ed9",
+    "AdminConsentDescription": "ConnectorsAuth is a special empty delegated permission designed specially for the connectors First party app migration project",
+    "AdminConsentDisplayName": "Connector First Party app migration",
+    "Id": "cfca31e1-c5fa-444c-892d-bbe6dd35b539",
     "IsEnabled": true,
     "Origin": null,
     "Type": "User",
-    "UserConsentDescription": "Grants access to execute all operations of Dataverse connector",
-    "UserConsentDisplayName": "Execute all operations of Dataverse connector",
-    "Value": "Operations.Execute.All",
+    "UserConsentDescription": "ConnectorsAuth is a special empty delegated permission designed specially for the connectors First party app migration project",
+    "UserConsentDisplayName": "Connector First Party app migration",
+    "Value": "ConnectorsAuth",
     "AdditionalProperties": {}
   },
   {
@@ -21792,15 +21792,15 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "ConnectorsAuth is a special empty delegated permission designed specially for the connectors First party app migration project",
-    "AdminConsentDisplayName": "Connector First Party app migration",
-    "Id": "cfca31e1-c5fa-444c-892d-bbe6dd35b539",
+    "AdminConsentDescription": "Grants access to execute all operations of Dataverse connector",
+    "AdminConsentDisplayName": "Execute all operations of Dataverse connector",
+    "Id": "9247bf48-93e9-48a1-821c-2a5dec0a0ed9",
     "IsEnabled": true,
     "Origin": null,
     "Type": "User",
-    "UserConsentDescription": "ConnectorsAuth is a special empty delegated permission designed specially for the connectors First party app migration project",
-    "UserConsentDisplayName": "Connector First Party app migration",
-    "Value": "ConnectorsAuth",
+    "UserConsentDescription": "Grants access to execute all operations of Dataverse connector",
+    "UserConsentDisplayName": "Execute all operations of Dataverse connector",
+    "Value": "Operations.Execute.All",
     "AdditionalProperties": {}
   },
   {

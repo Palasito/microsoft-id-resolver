@@ -22716,6 +22716,18 @@
     "AdditionalProperties": {}
   },
   {
+    "AdminConsentDescription": "Allows the application to request PMP Assistant information on behalf of the signed-in user, subject to the user's existing PMP permissions.",
+    "AdminConsentDisplayName": "Read PMP Assistant information",
+    "Id": "849ca2a0-3489-42c3-9579-b236f31f4548",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allows the application to request PMP Assistant information on your behalf, subject to your existing PMP permissions.",
+    "UserConsentDisplayName": "Read PMP Assistant information",
+    "Value": "Intelligence.Read",
+    "AdditionalProperties": {}
+  },
+  {
     "AdminConsentDescription": "Read all published labels and label policies for an organization on your behalf.",
     "AdminConsentDisplayName": "InformationProtectionPolicy.Read.All",
     "Id": "bf59e00b-be0a-4c3d-bf14-ce55d7146a41",

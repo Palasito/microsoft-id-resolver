@@ -19644,30 +19644,6 @@
     "AdditionalProperties": {}
   },
   {
-    "AdminConsentDescription": "Allow application full access to the Chat service aggregator on behalf of the signed-in user",
-    "AdminConsentDisplayName": "Have full access to the Chat Service Aggregator",
-    "Id": "68c6d621-ef73-4169-82d9-8a3e930a2087",
-    "IsEnabled": true,
-    "Origin": null,
-    "Type": "Admin",
-    "UserConsentDescription": "Allow application full access to the Chat service aggregator on behalf of the signed-in user",
-    "UserConsentDisplayName": "Have full access to the Chat Service Aggregator",
-    "Value": "user_impersonation",
-    "AdditionalProperties": {}
-  },
-  {
-    "AdminConsentDescription": "Allow application CSA Service behavior",
-    "AdminConsentDisplayName": "Have access to CSA Service",
-    "Id": "64626988-0bf7-4404-9c5e-2e942162210c",
-    "IsEnabled": true,
-    "Origin": null,
-    "Type": "Admin",
-    "UserConsentDescription": "Allow application access to CSA Service",
-    "UserConsentDisplayName": "Have full access to CSA Service",
-    "Value": "Agent.Service.All",
-    "AdditionalProperties": {}
-  },
-  {
     "AdminConsentDescription": "Allow the app to read all announcements messages for the requesting user.",
     "AdminConsentDisplayName": "Read all announcements",
     "Id": "f06d0c46-34d8-4358-9782-36a2e777c812",
@@ -19713,6 +19689,30 @@
     "UserConsentDescription": "Allow application full access to Targeting Service on behalf\n  of the signed-in user. Created for CDT flow",
     "UserConsentDisplayName": "Have full\n  access to Targeting Service",
     "Value": "Targeting.ReadWrite",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allow application CSA Service behavior",
+    "AdminConsentDisplayName": "Have access to CSA Service",
+    "Id": "64626988-0bf7-4404-9c5e-2e942162210c",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allow application access to CSA Service",
+    "UserConsentDisplayName": "Have full access to CSA Service",
+    "Value": "Agent.Service.All",
+    "AdditionalProperties": {}
+  },
+  {
+    "AdminConsentDescription": "Allow application full access to the Chat service aggregator on behalf of the signed-in user",
+    "AdminConsentDisplayName": "Have full access to the Chat Service Aggregator",
+    "Id": "68c6d621-ef73-4169-82d9-8a3e930a2087",
+    "IsEnabled": true,
+    "Origin": null,
+    "Type": "Admin",
+    "UserConsentDescription": "Allow application full access to the Chat service aggregator on behalf of the signed-in user",
+    "UserConsentDisplayName": "Have full access to the Chat Service Aggregator",
+    "Value": "user_impersonation",
     "AdditionalProperties": {}
   },
   {
